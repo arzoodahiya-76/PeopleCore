@@ -29,7 +29,7 @@ const groups = [
         title: 'WORKFORCE',
         items: [
             { name: 'Attendance', path: '/attendance', icon: CalendarDays },
-            { name: 'Leave Management', path: '/leaves', icon: CalendarCheck },
+            { name: 'Leave Management', path: '/leave', icon: CalendarCheck },
             { name: 'Payroll', path: '/payroll', icon: Wallet },
             { name: 'Performance', path: '/performance', icon: TrendingUp },
         ],

@@ -1,3 +1,16 @@
+
+import OrganisationChart from './pages/OrganisationChart';
+import Attendance from './pages/Attendance';
+import LeaveManagement from './pages/LeaveManagement';
+import Payroll from './pages/Payroll';
+import Performance from './pages/Performance';
+import Reports from './pages/Reports';
+import AuditLogs from './pages/AuditLogs';
+import Settings from './pages/Settings';
+
+import './styles/workforce.css';
+
+
 import {
   BrowserRouter,
   Routes,
@@ -11,7 +24,7 @@ import Employees from './pages/Employees';
 import AddEmployee from './pages/AddEmployee';
 import EmployeeProfile from './pages/EmployeeProfile';
 import Departments from './pages/Departments';
-import ComingSoon from './pages/ComingSoon';
+
 
 export default function App() {
 
@@ -47,42 +60,42 @@ export default function App() {
 
             <Route
                 path="organisation"
-                element={<ComingSoon title="Organisation Chart" />}
+                element={<OrganisationChart />}
             />
 
             <Route
                 path="attendance"
-                element={<ComingSoon title="Attendance" />}
+                element={<Attendance />}
             />
+
 
             <Route
-                path="leaves"
-                element={<ComingSoon title="Leave Management" />}
+                path="leave"
+                element={<LeaveManagement />}
             />
-
             <Route
                 path="payroll"
-                element={<ComingSoon title="Payroll" />}
+                element={<Payroll />}
             />
 
             <Route
                 path="performance"
-                element={<ComingSoon title="Performance" />}
+                element={<Performance />}
             />
 
             <Route
                 path="reports"
-                element={<ComingSoon title="Reports and Analytics" />}
+                element={<Reports />}
             />
 
             <Route
                 path="audit"
-                element={<ComingSoon title="Audit Logs" />}
+                element={<AuditLogs />}
             />
 
             <Route
                 path="settings"
-                element={<ComingSoon title="Settings" />}
+                element={<Settings />}
             />
 
             <Route
