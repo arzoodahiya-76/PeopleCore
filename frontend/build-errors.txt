@@ -1,0 +1,36 @@
+
+> frontend@0.0.0 build
+> tsc -b && vite build
+
+src/App.tsx(11,8): error TS1192: Module '"/Users/arzoodahiya/Desktop/peoplecore/frontend/src/pages/AddEmployee"' has no default export.
+src/components/employees/EmployeeForm.tsx(45,25): error TS2345: Argument of type '{ name: string; email: string; department: string; designation: string; salary: number; joiningDate: string; }' is not assignable to parameter of type 'void'.
+src/hooks/useEmployees.ts(8,5): error TS2305: Module '"../api/employeeApi"' has no exported member 'getEmployees'.
+src/hooks/useEmployees.ts(9,5): error TS2305: Module '"../api/employeeApi"' has no exported member 'createEmployee'.
+src/main.tsx(10,8): error TS2300: Duplicate identifier 'App'.
+src/main.tsx(36,8): error TS2300: Duplicate identifier 'App'.
+src/pages/Dashboard.tsx(40,19): error TS2339: Property 'map' does not exist on type '{}'.
+src/pages/Dashboard.tsx(40,23): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/pages/Dashboard.tsx(43,37): error TS2339: Property 'filter' does not exist on type '{}'.
+src/pages/Dashboard.tsx(44,9): error TS7006: Parameter 'employee' implicitly has an 'any' type.
+src/pages/Dashboard.tsx(48,10): error TS7006: Parameter 'sum' implicitly has an 'any' type.
+src/pages/Dashboard.tsx(48,15): error TS7006: Parameter 'employee' implicitly has an 'any' type.
+src/pages/Dashboard.tsx(89,38): error TS2339: Property 'length' does not exist on type '{}'.
+src/pages/Dashboard.tsx(117,30): error TS2740: Type '{}' is missing the following properties from type 'Employee[]': length, pop, push, concat, and 35 more.
+src/pages/Dashboard.tsx(131,53): error TS2339: Property 'slice' does not exist on type '{}'.
+src/pages/Departments.tsx(16,30): error TS2339: Property 'map' does not exist on type '{}'.
+src/pages/Departments.tsx(16,34): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/pages/Departments.tsx(36,47): error TS2339: Property 'filter' does not exist on type '{}'.
+src/pages/Departments.tsx(37,25): error TS7006: Parameter 'employee' implicitly has an 'any' type.
+src/pages/Departments.tsx(42,48): error TS2322: Type 'unknown' is not assignable to type 'Key | null | undefined'.
+src/pages/Departments.tsx(48,33): error TS2322: Type 'unknown' is not assignable to type 'ReactNode'.
+src/pages/EmployeeProfile.tsx(19,28): error TS2339: Property 'find' does not exist on type '{}'.
+src/pages/EmployeeProfile.tsx(20,9): error TS7006: Parameter 'item' implicitly has an 'any' type.
+src/pages/Employees.tsx(22,30): error TS2339: Property 'map' does not exist on type '{}'.
+src/pages/Employees.tsx(22,34): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/pages/Employees.tsx(25,32): error TS2339: Property 'filter' does not exist on type '{}'.
+src/pages/Employees.tsx(25,39): error TS7006: Parameter 'employee' implicitly has an 'any' type.
+src/pages/Employees.tsx(81,37): error TS2322: Type 'unknown' is not assignable to type 'Key | null | undefined'.
+src/pages/Employees.tsx(81,48): error TS2322: Type 'unknown' is not assignable to type 'ReactNode'.
+src/types/employee.ts(25,17): error TS2307: Cannot find module './axios' or its corresponding type declarations.
+src/types/employee.ts(28,5): error TS2440: Import declaration conflicts with local declaration of 'Employee'.
+src/types/employee.ts(29,5): error TS2440: Import declaration conflicts with local declaration of 'CreateEmployee'.
